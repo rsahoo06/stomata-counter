@@ -36,7 +36,7 @@ Manual counts are 85 to 156 stomata per Setaria image.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/stomata-counter.git
+git clone https://github.com/rsahoo32/stomata-counter.git
 cd stomata-counter
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
